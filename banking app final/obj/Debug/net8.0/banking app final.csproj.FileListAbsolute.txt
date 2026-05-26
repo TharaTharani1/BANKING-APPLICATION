@@ -1,0 +1,14 @@
+Z:\c#\26.05\banking app final\banking app final\bin\Debug\net8.0\banking app final.exe
+Z:\c#\26.05\banking app final\banking app final\bin\Debug\net8.0\banking app final.deps.json
+Z:\c#\26.05\banking app final\banking app final\bin\Debug\net8.0\banking app final.runtimeconfig.json
+Z:\c#\26.05\banking app final\banking app final\bin\Debug\net8.0\banking app final.dll
+Z:\c#\26.05\banking app final\banking app final\bin\Debug\net8.0\banking app final.pdb
+Z:\c#\26.05\banking app final\banking app final\obj\Debug\net8.0\banking app final.GeneratedMSBuildEditorConfig.editorconfig
+Z:\c#\26.05\banking app final\banking app final\obj\Debug\net8.0\banking app final.AssemblyInfoInputs.cache
+Z:\c#\26.05\banking app final\banking app final\obj\Debug\net8.0\banking app final.AssemblyInfo.cs
+Z:\c#\26.05\banking app final\banking app final\obj\Debug\net8.0\banking app final.csproj.CoreCompileInputs.cache
+Z:\c#\26.05\banking app final\banking app final\obj\Debug\net8.0\banking app final.dll
+Z:\c#\26.05\banking app final\banking app final\obj\Debug\net8.0\refint\banking app final.dll
+Z:\c#\26.05\banking app final\banking app final\obj\Debug\net8.0\banking app final.pdb
+Z:\c#\26.05\banking app final\banking app final\obj\Debug\net8.0\banking app final.genruntimeconfig.cache
+Z:\c#\26.05\banking app final\banking app final\obj\Debug\net8.0\ref\banking app final.dll
