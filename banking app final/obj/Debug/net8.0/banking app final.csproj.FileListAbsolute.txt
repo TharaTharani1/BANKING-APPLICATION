@@ -12,3 +12,4 @@ Z:\c#\26.05\banking app final\banking app final\obj\Debug\net8.0\refint\banking 
 Z:\c#\26.05\banking app final\banking app final\obj\Debug\net8.0\banking app final.pdb
 Z:\c#\26.05\banking app final\banking app final\obj\Debug\net8.0\banking app final.genruntimeconfig.cache
 Z:\c#\26.05\banking app final\banking app final\obj\Debug\net8.0\ref\banking app final.dll
+Z:\c#\26.05\banking app final\banking app final\obj\Debug\net8.0\banking app final.sourcelink.json

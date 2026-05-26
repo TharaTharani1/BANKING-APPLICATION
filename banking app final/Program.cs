@@ -59,7 +59,7 @@ namespace banking_app_final
                                  amount.ToString("F2"));
 
                 Console.WriteLine("Withdrawal successful!");
-                Console.WriteLine("New Balance: " +
+                Console.WriteLine("New Balance is: " +
                                   Balance.ToString("F2"));
 
                 return true;
@@ -73,7 +73,7 @@ namespace banking_app_final
 
         public void ShowAccountDetails()
         {
-            Console.WriteLine("===== ACCOUNT DETAILS =====");
+            Console.WriteLine("==========ACCOUNT DETAILS ========");
             Console.WriteLine("Bank Name      : " + BankName);
             Console.WriteLine("Account Holder : " + AccountHolder);
             Console.WriteLine("Account Number : " + AccountNumber);
@@ -111,7 +111,7 @@ namespace banking_app_final
         
         static void ShowMenu()
         {
-            Console.WriteLine("\n===== MENU =====");
+            Console.WriteLine("\n=============== MENU ===============");
             Console.WriteLine("1. View Account");
             Console.WriteLine("2. Check Balance");
             Console.WriteLine("3. Deposit");
@@ -125,7 +125,7 @@ namespace banking_app_final
         {
             string bankName = "HNB Bank";
             string accountHolder;
-            string accountNumber = "123456789";
+            string accountNumber = "12345678";
             decimal balance;
 
             
